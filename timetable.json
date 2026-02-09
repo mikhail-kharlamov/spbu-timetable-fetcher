@@ -1,0 +1,400 @@
+{
+  "field_alias": "MATH",
+  "program_name": "Mathematics and Computer Science",
+  "admission_year": 2024,
+  "group_name": "24.Б31-мм",
+  "semester_start": "2026-02-01",
+  "semester_end": "2026-08-31",
+  "events": [
+    {
+      "weekday": 0,
+      "start_time": "09:30",
+      "end_time": "11:05",
+      "subject": "Geometry and Topology, lecture",
+      "location": "Universitetskiy prospekt 28, letter B, 2503",
+      "educators": [
+        "Nikanorova M."
+      ],
+      "date_start": "2026-02-16",
+      "date_end": "2026-05-25",
+      "occurrence_count": 15
+    },
+    {
+      "weekday": 0,
+      "start_time": "11:15",
+      "end_time": "12:50",
+      "subject": "Geometry and Topology, practical class",
+      "location": "Universitetskiy prospekt 28, letter B, 2503",
+      "educators": [
+        "Nikanorova M."
+      ],
+      "date_start": "2026-02-16",
+      "date_end": "2026-05-25",
+      "occurrence_count": 15
+    },
+    {
+      "weekday": 0,
+      "start_time": "13:40",
+      "end_time": "15:15",
+      "subject": "General English, Learning Trajectory 2 (A2-B2). English, practical class",
+      "location": "Universitetskiy prospekt 28, letter B, 3507",
+      "educators": [
+        "Parfenov A."
+      ],
+      "date_start": "2026-02-16",
+      "date_end": "2026-05-04",
+      "occurrence_count": 12
+    },
+    {
+      "weekday": 0,
+      "start_time": "13:40",
+      "end_time": "15:15",
+      "subject": "General English, Learning Trajectory 2 (A2-B2). English, practical class",
+      "location": "Universitetskiy prospekt 28, letter B, 2507",
+      "educators": [
+        "Bagdasarova I."
+      ],
+      "date_start": "2026-02-16",
+      "date_end": "2026-05-04",
+      "occurrence_count": 12
+    },
+    {
+      "weekday": 0,
+      "start_time": "13:40",
+      "end_time": "15:15",
+      "subject": "General English, Learning Trajectory 2 (A2-B2). English, practical class",
+      "location": "Universitetskiy prospekt 28, letter B, 3512",
+      "educators": [
+        "Shashukova A."
+      ],
+      "date_start": "2026-02-16",
+      "date_end": "2026-05-04",
+      "occurrence_count": 12
+    },
+    {
+      "weekday": 0,
+      "start_time": "13:40",
+      "end_time": "15:15",
+      "subject": "General English, Learning Trajectory 3 (B1-B2). English, practical class",
+      "location": "Universitetskiy prospekt 28, letter B, 3505",
+      "educators": [
+        "Anoshina E."
+      ],
+      "date_start": "2026-02-16",
+      "date_end": "2026-05-04",
+      "occurrence_count": 12
+    },
+    {
+      "weekday": 0,
+      "start_time": "13:40",
+      "end_time": "15:15",
+      "subject": "General English, Learning Trajectory 3 (B1-B2). English, practical class",
+      "location": "Universitetskiy prospekt 28, letter B, 3503",
+      "educators": [
+        "Lifanova L."
+      ],
+      "date_start": "2026-02-16",
+      "date_end": "2026-05-04",
+      "occurrence_count": 12
+    },
+    {
+      "weekday": 0,
+      "start_time": "13:40",
+      "end_time": "15:15",
+      "subject": "General English, Learning Trajectory 3 (B1-B2). English, practical class",
+      "location": "Universitetskiy prospekt 28, letter B, 1507",
+      "educators": [
+        "Salakhova E."
+      ],
+      "date_start": "2026-02-16",
+      "date_end": "2026-05-25",
+      "occurrence_count": 15
+    },
+    {
+      "weekday": 0,
+      "start_time": "13:40",
+      "end_time": "15:15",
+      "subject": "General English, Learning Trajectory 4 (B2-B2+). English, practical class",
+      "location": "Universitetskiy prospekt 28, letter B, 1507",
+      "educators": [
+        "Salakhova E."
+      ],
+      "date_start": "2026-02-16",
+      "date_end": "2026-05-18",
+      "occurrence_count": 14
+    },
+    {
+      "weekday": 0,
+      "start_time": "15:25",
+      "end_time": "17:00",
+      "subject": "Algebra and Number Theory, practical class",
+      "location": "Universitetskiy prospekt 28, letter B, 2520",
+      "educators": [
+        "Zhamkov N."
+      ],
+      "date_start": "2026-02-16",
+      "date_end": "2026-05-25",
+      "occurrence_count": 15
+    },
+    {
+      "weekday": 1,
+      "start_time": "11:15",
+      "end_time": "12:50",
+      "subject": "Algorithms and Data Structures, lecture",
+      "location": "Universitetskiy prospekt 28, letter D, 2446",
+      "educators": [
+        "Soloviev I."
+      ],
+      "date_start": "2026-02-17",
+      "date_end": "2026-05-26",
+      "occurrence_count": 15
+    },
+    {
+      "weekday": 1,
+      "start_time": "13:40",
+      "end_time": "15:15",
+      "subject": "Differential Equations, lecture",
+      "location": "Universitetskiy prospekt 28, letter B, 2520",
+      "educators": [
+        "Vasileva E."
+      ],
+      "date_start": "2026-02-17",
+      "date_end": "2026-05-26",
+      "occurrence_count": 15
+    },
+    {
+      "weekday": 1,
+      "start_time": "15:25",
+      "end_time": "18:45",
+      "subject": "Mathematical Analysis, lecture",
+      "location": "Universitetskiy prospekt 28, letter B, 2526",
+      "educators": [
+        "Aleksandrov A."
+      ],
+      "date_start": "2026-02-17",
+      "date_end": "2026-05-26",
+      "occurrence_count": 15
+    },
+    {
+      "weekday": 2,
+      "start_time": "11:15",
+      "end_time": "12:50",
+      "subject": "Calculus of Variations, lecture",
+      "location": "Universitetskiy prospekt 28, letter B,3534, 3536",
+      "educators": [
+        "Nazarov A."
+      ],
+      "date_start": "2026-02-11",
+      "date_end": "2026-05-20",
+      "occurrence_count": 15
+    },
+    {
+      "weekday": 2,
+      "start_time": "13:40",
+      "end_time": "15:15",
+      "subject": "Mathematical Analysis, practical class",
+      "location": "Universitetskiy prospekt 28, letter B, 2522",
+      "educators": [
+        "Ikhsanov L."
+      ],
+      "date_start": "2026-02-11",
+      "date_end": "2026-05-20",
+      "occurrence_count": 15
+    },
+    {
+      "weekday": 2,
+      "start_time": "15:00",
+      "end_time": "16:35",
+      "subject": "General English, Learning Trajectory 2 (A2-B2). English, practical class",
+      "location": "Universitetskiy prospekt 28, letter B, 2507",
+      "educators": [
+        "Iakovleva N."
+      ],
+      "date_start": "2026-02-25",
+      "date_end": "2026-05-06",
+      "occurrence_count": 11
+    },
+    {
+      "weekday": 2,
+      "start_time": "15:25",
+      "end_time": "17:00",
+      "subject": "General English, Learning Trajectory 2 (A2-B2). English, practical class",
+      "location": "Universitetskiy prospekt 28, letter B, 3512",
+      "educators": [
+        "Shashukova A."
+      ],
+      "date_start": "2026-02-11",
+      "date_end": "2026-05-06",
+      "occurrence_count": 13
+    },
+    {
+      "weekday": 2,
+      "start_time": "15:25",
+      "end_time": "17:00",
+      "subject": "General English, Learning Trajectory 2 (A2-B2). English, practical class",
+      "location": "Universitetskiy prospekt 28, letter B, 3507",
+      "educators": [
+        "Parfenov A."
+      ],
+      "date_start": "2026-02-11",
+      "date_end": "2026-05-06",
+      "occurrence_count": 13
+    },
+    {
+      "weekday": 2,
+      "start_time": "15:25",
+      "end_time": "17:00",
+      "subject": "General English, Learning Trajectory 3 (B1-B2). English, practical class",
+      "location": "Universitetskiy prospekt 28, letter B, 3503",
+      "educators": [
+        "Lifanova L."
+      ],
+      "date_start": "2026-02-11",
+      "date_end": "2026-05-06",
+      "occurrence_count": 13
+    },
+    {
+      "weekday": 2,
+      "start_time": "15:25",
+      "end_time": "17:00",
+      "subject": "General English, Learning Trajectory 3 (B1-B2). English, practical class",
+      "location": "Universitetskiy prospekt 28, letter B, 3505",
+      "educators": [
+        "Kononov B."
+      ],
+      "date_start": "2026-02-11",
+      "date_end": "2026-05-06",
+      "occurrence_count": 13
+    },
+    {
+      "weekday": 2,
+      "start_time": "15:25",
+      "end_time": "17:00",
+      "subject": "General English, Learning Trajectory 3 (B1-B2). English, practical class",
+      "location": "Universitetskiy prospekt 28, letter B, 1507",
+      "educators": [
+        "Malkevich T."
+      ],
+      "date_start": "2026-02-11",
+      "date_end": "2026-05-13",
+      "occurrence_count": 14
+    },
+    {
+      "weekday": 2,
+      "start_time": "15:25",
+      "end_time": "17:00",
+      "subject": "General English, Learning Trajectory 4 (B2-B2+). English, practical class",
+      "location": "Universitetskiy prospekt 28, letter B, 3505",
+      "educators": [
+        "Anoshina E."
+      ],
+      "date_start": "2026-02-11",
+      "date_end": "2026-05-13",
+      "occurrence_count": 14
+    },
+    {
+      "weekday": 3,
+      "start_time": "09:30",
+      "end_time": "12:50",
+      "subject": "Algebra and Number Theory, lecture",
+      "location": "Universitetskiy prospekt 28, letter B,3526",
+      "educators": [
+        "Generalov A."
+      ],
+      "date_start": "2026-02-12",
+      "date_end": "2026-05-28",
+      "occurrence_count": 16
+    },
+    {
+      "weekday": 3,
+      "start_time": "13:40",
+      "end_time": "15:15",
+      "subject": "Differential Equations, practical class",
+      "location": "Universitetskiy prospekt 28, letter B, 2520",
+      "educators": [
+        "Rogatykh N."
+      ],
+      "date_start": "2026-02-12",
+      "date_end": "2026-05-21",
+      "occurrence_count": 15
+    },
+    {
+      "weekday": 5,
+      "start_time": "09:30",
+      "end_time": "11:05",
+      "subject": "Programming C++, practical class",
+      "location": "Universitetskiy prospekt 28, letter D, 2444",
+      "educators": [
+        "Lebedinskaia N."
+      ],
+      "date_start": "2026-02-14",
+      "date_end": "2026-05-23",
+      "occurrence_count": 15
+    },
+    {
+      "weekday": 5,
+      "start_time": "09:30",
+      "end_time": "11:05",
+      "subject": "Programming C++, practical class",
+      "location": "Universitetskiy prospekt 28, letter D, 2444",
+      "educators": [
+        "Lebedinskii D."
+      ],
+      "date_start": "2026-02-14",
+      "date_end": "2026-05-23",
+      "occurrence_count": 15
+    },
+    {
+      "weekday": 5,
+      "start_time": "11:30",
+      "end_time": "13:05",
+      "subject": "Programming C++, supervised self-study",
+      "location": "Universitetskiy prospekt 28, letter D, 2444",
+      "educators": [
+        "Lebedinskii D."
+      ],
+      "date_start": "2026-02-14",
+      "date_end": "2026-05-23",
+      "occurrence_count": 15
+    },
+    {
+      "weekday": 5,
+      "start_time": "11:30",
+      "end_time": "13:05",
+      "subject": "Programming C++, supervised self-study",
+      "location": "Universitetskiy prospekt 28, letter D, 2444",
+      "educators": [
+        "Lebedinskaia N."
+      ],
+      "date_start": "2026-02-14",
+      "date_end": "2026-05-23",
+      "occurrence_count": 15
+    },
+    {
+      "weekday": 5,
+      "start_time": "17:10",
+      "end_time": "18:40",
+      "subject": "History of Russia, lecture",
+      "location": "",
+      "educators": [
+        "Barinov D."
+      ],
+      "date_start": "2026-02-14",
+      "date_end": "2026-05-02",
+      "occurrence_count": 12
+    },
+    {
+      "weekday": 5,
+      "start_time": "18:50",
+      "end_time": "20:20",
+      "subject": "History of Russia, lecture",
+      "location": "",
+      "educators": [
+        "Barinov D."
+      ],
+      "date_start": "2026-02-14",
+      "date_end": "2026-05-02",
+      "occurrence_count": 12
+    }
+  ]
+}
